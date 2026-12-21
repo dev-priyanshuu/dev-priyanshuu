@@ -7,7 +7,7 @@
 <br/>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-priyanshu--shukla1217-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/priyanshu-shukla1217)
-![Location](https://img.shields.io/badge/Indore%2C%20India-open%20to%20relocate-1f2937?style=flat-square)
+![Location](https://img.shields.io/badge/Noida%2C%20India-open%20to%20relocate-1f2937?style=flat-square)
 
 </div>
 
@@ -15,7 +15,7 @@
 
 ## About
 
-AI Engineer based in Indore. Currently a Jr AI Engineer at **Oil on Wheelz** (DCQ Logistics). Before that, Founding AI Engineer at **Qlaws.ai**.
+AI Engineer based in Noida. Currently a Jr AI Engineer at **Oil on Wheelz** (DCQ Logistics). Before that, Founding AI Engineer at **Qlaws.ai**.
 I build LLM applications end to end: retrieval, multi-agent pipelines, model evaluation, and the APIs and interfaces around them.
 
 <br/>
